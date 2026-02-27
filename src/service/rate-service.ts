@@ -2,7 +2,7 @@ import { Carrier } from "../carriers/carrier.interface";
 import { RateQuote, RateRequest, RateRequestSchema } from "../domain/models";
 import { ValidationError, CarrierApiError } from "../domain/errors";
 
-class RateService {
+export class RateService {
     constructor(private carrier: Carrier) {}
 
     async getRates(request: RateRequest): Promise<RateQuote[]> {

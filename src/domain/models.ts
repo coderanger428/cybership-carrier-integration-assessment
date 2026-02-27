@@ -13,7 +13,7 @@ export const PackageSchema = z.object({
     weight: z.number().positive(),
     length: z.number().positive(),
     width: z.number().positive(),
-    height: z.number().positive,
+    height: z.number().positive(),
 });
 export type Package = z.infer<typeof PackageSchema>;
 
